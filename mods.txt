@@ -1,1 +1,2 @@
 # название|ссылка|sha256
+Io Purple (Wisp)|https://github.com/GGCMRFIRE/dota-skins/releases/download/io-purple/io_purple.vpk|8F427FD6A3259DB9B9ECE420F2653647C66FC7A431E7DBB81585EE1810F2F505
